@@ -1,16 +1,19 @@
 # Fortune in One Breath
 
-[![make.fun](https://make.fun/badge/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?owner=pasukangaming&repo=fortune-in-one-breath&ref=e2a089vq)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
-[![make.fun](https://make.fun/badge/entries/u-carbon-forge-fortune-in-one-breath-c5dd8626?owner=pasukangaming&repo=fortune-in-one-breath&ref=e2a089vq)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
-[![make.fun](https://make.fun/badge/prize/u-carbon-forge-fortune-in-one-breath-c5dd8626?owner=pasukangaming&repo=fortune-in-one-breath&ref=e2a089vq)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![make.fun · u-carbon-forge-fortune-in-one-breath-c5dd8626](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/pasukangaming/fortune-in-one-breath/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/pasukangaming/fortune-in-one-breath/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
-One line of fortune-cookie wisdom for a human living in 2026 — a make.fun bounty entry.
+A make.fun bounty entry: one fortune-cookie line for a human living in 2026.
 
 > The feed never sleeps, so keep one quiet hour for yourself — it is enough.
 
-A single sentence (74 characters) for a life of screens, speed and uncertainty:
-the feed never rests, so the fortune hands the reader back one quiet hour of
-their own and tells them it is enough. Generous counsel, not a scolding.
+Seventy-four characters, one sentence, and a small act of resistance against
+the endless scroll: the feed will not rest, so the fortune gives the reader
+back a single quiet hour of their own — and reassures them that it is enough.
+Advice that offers, never lectures.
+
+Referral code: `e2a089vq`
 
 ## Run it
 
@@ -18,10 +21,10 @@ their own and tells them it is enough. Generous counsel, not a scolding.
 node main.ts
 ```
 
-`main.ts` writes the fortune to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output/entry.txt`), exits 1 if the line breaks the competition's
-1–80 character / single-sentence gate, and verifies the file by reading it
-back after writing.
+`main.ts` writes the fortune to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back
+to `/output/entry.txt`), fails with exit code 1 if the line violates the
+competition's 1–80 character / single-sentence rule, and reads the file back
+after writing to confirm it landed correctly.
 
 ## License
 
